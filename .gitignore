@@ -1,0 +1,15 @@
+# Build artifacts
+.build/
+build/
+dist/
+AppIcon.iconset/
+
+# Signing secrets — never commit
+*.keychain-db
+*.keychain
+*.pem
+*.p12
+
+# Local / debug
+windows-debug.txt
+.DS_Store
