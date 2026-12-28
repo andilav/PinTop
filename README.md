@@ -1,6 +1,7 @@
 # PinTop
-
-<img src="docs/icon.png" width="128" alt="PinTop icon">
+<p align="center">
+  <img src="docs/icon.png" width="256" alt="PinTop icon">
+</p>
 
 Закрепляет любое окно macOS поверх остальных. Иконка булавки в строке меню →
 «Закрепить окно сверху…» → выберите окно → готово.
