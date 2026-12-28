@@ -22,7 +22,7 @@
 ## Сборка из исходников
 
 ```bash
-git clone https://github.com/<ваш-ник>/PinTop.git
+git clone https://github.com/andilav/PinTop.git
 cd PinTop
 ./setup-signing.sh   # один раз: стабильная подпись, чтобы разрешение не слетало при пересборках
 ./install.sh         # соберёт и установит в /Applications
